@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Aether</string>
+    <string name="app_tagline">Personal Neural Assistant</string>
+
+    <!-- Navigation -->
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_history">History</string>
+
+    <!-- Assistant Screen -->
+    <string name="status_ready">GEMINI NEURAL LINK • READY</string>
+    <string name="status_listening">LISTENING • SPEAK NOW</string>
+    <string name="status_processing">PROCESSING VIA GEMINI…</string>
+    <string name="status_speaking">SPEAKING RESPONSE…</string>
+    <string name="empty_greeting_title">How can I assist you?</string>
+    <string name="empty_greeting_subtitle">Tap the orb to speak a command, attach a photo, or trigger Android actions like timers, events, and apps.</string>
+    <string name="input_placeholder">Ask Aether or give a command…</string>
+    <string name="cd_voice_orb">Start or stop voice listening</string>
+    <string name="cd_send_message">Send message to Aether</string>
+    <string name="cd_attach_photo">Attach photo for visual analysis</string>
+    <string name="cd_toggle_tts">Toggle automatic spoken responses</string>
+    <string name="cd_new_session">Start new conversation session</string>
+    <string name="cd_speak_reply">Read response aloud</string>
+    <string name="cd_stop_speaking">Stop reading aloud</string>
+    <string name="cd_copy_reply">Copy response text</string>
+    <string name="cd_remove_photo">Remove attached photo</string>
+    <string name="mic_permission_needed">Microphone permission is required for voice commands. Grant access or type your request below.</string>
+    <string name="grant_permission">Grant Mic Access</string>
+
+    <!-- Action Cards -->
+    <string name="action_card_badge">ANDROID INTENT TRIGGER</string>
+    <string name="action_run_now">Execute Action</string>
+    <string name="action_run_again">Run Again</string>
+    <string name="action_executed">Executed</string>
+    <string name="action_pending">Ready</string>
+    <string name="action_failed">Action Note</string>
+
+    <!-- Capabilities Screen -->
+    <string name="capabilities_title">Device Actions</string>
+    <string name="capabilities_subtitle">Gemini parses your natural voice commands into live Android system intents.</string>
+    <string name="telemetry_header">LIVE DEVICE TELEMETRY</string>
+    <string name="flashlight_label">Flashlight</string>
+    <string name="try_command">Try</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Session Archive</string>
+    <string name="history_subtitle">On-device conversation memory and executed intent log.</string>
+    <string name="history_search_hint">Search past conversations…</string>
+    <string name="history_empty_title">No saved sessions yet</string>
+    <string name="history_empty_subtitle">Your voice commands, Gemini answers, and triggered device actions will appear here.</string>
+    <string name="cd_delete_session">Delete session</string>
+</resources>
